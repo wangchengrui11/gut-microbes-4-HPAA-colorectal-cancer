@@ -1,0 +1,6 @@
+# Preserve archived source bytes for the published SHA-256 manifest.
+*.R -text
+*.py -text
+*.md text eol=lf
+SHA256SUMS.txt text eol=lf
+.gitattributes text eol=lf
