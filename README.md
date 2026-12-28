@@ -1,10 +1,12 @@
 # 4-HPAA and colorectal cancer
 
-This repository contains 29 R scripts and 3 Python scripts for the study of gut microbiota-associated 4-hydroxyphenylacetic acid (4-HPAA) in colorectal cancer. It pairs the archived analysis code with selected results from manuscript version 5. Raw datasets, full database exports and rendered figures are outside the scope of this repository.
+This repository provides the analysis scripts and selected source data supporting the study “Gut microbiota-associated 4-hydroxyphenylacetic acid increases CA I and CA II expression in colorectal cancer cells”.
+
+The computational analyses include gut microbiome profiling, tissue metabolomics, microbe–metabolite association analysis, molecular target prediction, bulk transcriptomics and single-cell transcriptomics.
 
 ## Supplementary results by script
 
-Each file is stored beside the script that produced its data. The eight Excel workbooks present the corresponding CSV results in manuscript format. The two CSV links for S5 point to the original program outputs. Use UniProt accessions to match targets across those files.
+Supplementary tables and selected analysis outputs are organised alongside their corresponding scripts. Tables S1–S4 and S6–S8 are provided in Excel format. The source data underlying Table S5 are provided as two CSV files, which can be linked using UniProt accession numbers.
 
 | Table | Contents | Script | Program output |
 | --- | --- | --- | --- |
