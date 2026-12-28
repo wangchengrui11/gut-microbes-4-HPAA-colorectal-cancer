@@ -1,6 +1,37 @@
 # 4-HPAA and colorectal cancer
 
-This repository contains the computational analyses and individual plots for the microbiota, tissue metabolomics, target prediction and transcriptomics results in manuscript version 4. It includes 29 R scripts and 3 Python scripts. Source datasets, curated input tables and rendered figures are supplied separately.
+This repository contains 29 R scripts and 3 Python scripts for the study of gut microbiota-associated 4-hydroxyphenylacetic acid (4-HPAA) in colorectal cancer. It pairs the archived analysis code with selected results from manuscript version 5. Raw datasets, full database exports and rendered figures are outside the scope of this repository.
+
+## Supplementary results by script
+
+Each file is stored beside the script that produced its data. The eight Excel workbooks present the corresponding CSV results in manuscript format. The two CSV links for S5 point to the original program outputs. Use UniProt accessions to match targets across those files.
+
+| Table | Contents | Script | Program output |
+| --- | --- | --- | --- |
+| [S1](01_Fig1_S1/Species/60_R/source/Table_S1_LEfSe.xlsx) | Species-level LEfSe results for the two cohorts | [draw.R](01_Fig1_S1/Species/60_R/source/draw.R) | `LEfSe.csv` |
+| [S2](01_Fig1_S1/Species/60_R/source/Table_S2_Cohort_concordance.xlsx) | Species with concordant enrichment across cohorts | [draw.R](01_Fig1_S1/Species/60_R/source/draw.R) | `cross_cohort.csv` |
+| [S3](01_Fig1_S1/Species/60_R/source/Table_S3_gutMGene.xlsx) | Literature records linking gut microbes and metabolites | [draw.R](01_Fig1_S1/Species/60_R/source/draw.R) | `gutMGene_records.csv` |
+| [S4A](06_Upstream/scripts/Table_S4A_Tissue_metabolomics_RPLC.xlsx) | Colorectal tumour and adjacent mucosa comparisons by RPLC | [main_integrated_multiomics.R](06_Upstream/scripts/main_integrated_multiomics.R) | `legacy_unverified_MTBLS8090_reverse_phase.csv` |
+| [S4B](06_Upstream/scripts/Table_S4B_Tissue_metabolomics_HILIC.xlsx) | Colorectal tumour and adjacent mucosa comparisons by HILIC | [main_integrated_multiomics.R](06_Upstream/scripts/main_integrated_multiomics.R) | `legacy_unverified_MTBLS8090_HILIC.csv` |
+| S5A–B | Prediction scores, ranks, assay identifiers and inhibition constants | [draw.R](03_Fig3/Final/60_R/source/draw.R) | [targets18.csv](03_Fig3/Final/60_R/source/targets18.csv) |
+| S5A | Tissue expression estimates for the shared targets | [01_F06_05_target_transcriptome.R](04_Fig4_S3_S4/Target_expression/01_F06_05_target_transcriptome.R) | [F06_05_plotted_data.csv](04_Fig4_S3_S4/Target_expression/F06_05_plotted_data.csv) |
+| [S6](04_Fig4_S3_S4/Single_cell/60_R/source/Table_S6_Sample_QC.xlsx) | Single-cell quality metrics by sample | [draw.R](04_Fig4_S3_S4/Single_cell/60_R/source/draw.R) | `GSE132465_sample_QC.csv` |
+| [S7](04_Fig4_S3_S4/Composition/60_R/source/Table_S7_Epithelial_sampling.xlsx) | Epithelial sampling and detection in paired tissues | [plot_extra.R](04_Fig4_S3_S4/Composition/60_R/source/plot_extra.R) | `paired_individual.csv` |
+| [S8](04_Fig4_S3_S4/Single_cell/60_R/source/Table_S8_Epithelial_pairs.xlsx) | Paired epithelial expression measurements | [draw.R](04_Fig4_S3_S4/Single_cell/60_R/source/draw.R) | `GSE132465_epithelial_pairs.csv` |
+
+- S4A and S4B correspond to the historical `legacy_de` export in the upstream script. The ID-based analysis in `50_limma/recalculate.R` produces separate outputs. See the data check under Figure 2.
+- For S5, `targets18.csv` contains the prediction and biochemical evidence. `F06_05_plotted_data.csv` supplies the tissue estimates. A blank estimate indicates that the filtered expression table did not provide a value.
+- For S6, [extract.py](04_Fig4_S3_S4/Single_cell/60_R/extract.py) computes the sample metrics that the single-cell plotting script exports. S7 and S8 cover sampling and paired expression, respectively.
+- The RT-qPCR primer list (S9) and the reported perturbation summary (S10) have no generating script in this archive. The Figure 5 directory documents the method only.
+
+## Public datasets
+
+| Analysis | Data sources |
+| --- | --- |
+| Faecal metagenomics | [Zeller et al. (PRJEB6070)](https://www.ebi.ac.uk/ena/browser/view/PRJEB6070), [Yu et al. (PRJEB10878)](https://www.ebi.ac.uk/ena/browser/view/PRJEB10878) |
+| Tissue metabolomics | [MetaboLights MTBLS8090](https://www.ebi.ac.uk/metabolights/MTBLS8090), 35 matched pairs |
+| Bulk transcriptomics | [TCGA-COAD](https://portal.gdc.cancer.gov/projects/TCGA-COAD), [GSE39582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582), [GSE41258](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41258) |
+| Single-cell transcriptomics | [GSE132465](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465) |
 
 ## Coverage
 
@@ -18,7 +49,7 @@ This repository contains the computational analyses and individual plots for the
 
 Use a working copy of the input data. Run each command from the directory containing its script unless otherwise indicated. Several scripts overwrite prior exports. The folder numbers group analyses by figure. There is no single command for the complete study.
 
-R packages depend on the step. Check the imports at the beginning of each script. Key packages include data.table, ggplot2, ragg, vegan, lefser, limma, ropls, Seurat and rhdf5. The Python data extractors require Python 3 and NumPy. The single-cell cache builder also requires h5py. Some plots use Cairo, Arial or Times New Roman.
+R packages depend on the step. Check the imports at the beginning of each script. Packages used across the workflows include data.table, ggplot2, ggrepel, scales, jsonlite, ragg, vegan, lefser, limma, ropls, SummarizedExperiment, sva, ComplexHeatmap, circlize, Matrix, future, Seurat and rhdf5. The Python data extractors require Python 3 and NumPy. The single-cell cache builder also requires h5py. Some plots use Cairo, Arial or Times New Roman.
 
 ### Upstream analyses
 
@@ -52,12 +83,14 @@ In `01_Fig1_S1/Species/60_R/source`, supply `inputs/lda.csv`, `inputs/microbe_me
 
 - For prediction inputs, set `CRC_TARGET_BASE` to the directory containing the original database exports and `CRC_PLOT_OUTPUT` to a working output folder. The scripts in `03_Fig3/Source_processing` also read companion 4-pyridoxic acid exports. Use the 4-HPAA results for Figure 3.
 - Run `draw.R` in `03_Fig3/Final/60_R/source` with `A_Swiss_4HPAA_all_single_proteins.csv`, `B_SEA_4-HPAA_all_human.csv`, `C_ChEMBL_human_record_audit.csv`, `prediction_set_membership.csv` and `check18.csv` in that directory.
-- Set `CRC_PROJECT` to the prepared project directory. Run `04_Fig4_S3_S4/Target_expression/01_F06_05_target_transcriptome.R`. It joins target evidence to a filtered expression table. An absent estimate does not establish a lack of differential expression.
-- Run `Final/plot_target_effects.R` for Figure 4C. It reads `Final/60_R/targets18.csv` if present, otherwise `Target_expression/results/F06_05_plotted_data.csv`. To use another results directory, set `CRC_FIGURE_OUT` for both steps. Figure 3 has a different file named `targets18.csv`.
-- From `Single_cell/60_R`, run `python extract.py "GEO_DIRECTORY" source` with the original gzipped GSE132465 annotation and UMI matrix. Run `draw.R` in `source` for marker summaries and paired tests. Run `extract_epithelial.R` before `dense.R` for co-detection. The scripts in `Composition/60_R/source` use the corresponding single-cell summaries for cell proportions and sampling information.
+- Set `CRC_PROJECT` to the prepared project directory. The target reader expects `05_metabolite_target_prediction/自己做的结果/` beneath that directory. Adjust the relative path in `00_read_evidence.R` if your layout differs. Run `04_Fig4_S3_S4/Target_expression/01_F06_05_target_transcriptome.R`. It joins target evidence to a filtered expression table. An absent estimate does not establish a lack of differential expression.
+- Run `Final/plot_target_effects.R` for Figure 4C. It reads `Final/60_R/targets18.csv` if present, otherwise `Target_expression/results/F06_05_plotted_data.csv`. To use another results directory, set `CRC_FIGURE_OUT` for both steps. To plot the supplied data without rebuilding the expression table, copy [F06_05_plotted_data.csv](04_Fig4_S3_S4/Target_expression/F06_05_plotted_data.csv) to `04_Fig4_S3_S4/Target_expression/results/`. Figure 3 has a different file named `targets18.csv`.
+- From `Single_cell/60_R`, run `python extract.py "GEO_DIRECTORY" source` with the original gzipped GSE132465 annotation and UMI matrix. Run `draw.R` in `source` for marker summaries and paired tests. For co-detection, place one copy of each compressed GEO input under `Single_cell/` and run `extract_epithelial.R` before `dense.R` from `Single_cell/60_R/source/`. The alternate `extract_from_GEO.py` expects the original archive layout. The scripts in `Composition/60_R/source` use the corresponding single-cell summaries for cell proportions and sampling information.
 - For Figure 4F, put the two gzipped GEO files under `Donor_medians/raw`. In `Donor_medians`, run `python sc_extract.py` and `Rscript --vanilla figure4.R`. Copy `panels/celltype_dotplot_data.csv` into `Final/60_R/source` and run `celltypes.R` there.
 
 ## Validation scope
+
+The eight workbooks were checked against program outputs, allowing for numeric precision in Excel. The two S5 source tables were checked against the 18 shared targets and both reported inhibition constants. These checks cover the tabulated results.
 
 All 29 R scripts and 3 Python scripts passed syntax checks. Eighteen selected runs for Figures 1–4 completed on working copies of project inputs. Some runs started from prepared tables.
 
@@ -69,4 +102,4 @@ The full workflow has not been verified end to end. The bulk loader and Figure 5
 
 ## Integrity
 
-[SHA256SUMS.txt](SHA256SUMS.txt) covers all 32 R and Python source files. Run `sha256sum -c SHA256SUMS.txt` from the repository root with GNU coreutils. The checks verify file contents. Reproducing the analyses also requires the inputs and dependencies listed above.
+[SHA256SUMS.txt](SHA256SUMS.txt) covers 32 source files, eight workbooks and two CSV outputs. Run `sha256sum -c SHA256SUMS.txt` from the repository root with GNU coreutils. The checks verify file contents. Reproducing the analyses also requires the inputs and dependencies listed above.
