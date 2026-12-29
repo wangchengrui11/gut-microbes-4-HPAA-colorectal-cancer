@@ -1,0 +1,10 @@
+Condition,Pathway,Median_predicted_change,Nominal_Wilcoxon_P
+CA1+CA2 KD-like,Glycolysis,-0.009,4.01e-05
+CA1+CA2 KD-like,Hypoxia,-0.007,4.01e-05
+CA1+CA2 KD-like,OxPhos,-0.011,4.01e-05
+CA1+CA2 OE-like,Glycolysis,0.173,2.38e-07
+CA1+CA2 OE-like,Hypoxia,0.125,2.38e-07
+CA1+CA2 OE-like,OxPhos,0.168,2.38e-07
+CA2 OE-like,Glycolysis,0.228,2.38e-07
+CA2 OE-like,Hypoxia,0.156,2.38e-07
+CA2 OE-like,OxPhos,0.157,2.38e-07

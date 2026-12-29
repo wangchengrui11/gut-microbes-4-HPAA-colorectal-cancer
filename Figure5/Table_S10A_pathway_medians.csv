@@ -1,0 +1,7 @@
+Condition,Glycolysis,Hypoxia,OxPhos,Apoptosis
+CA1 KD-like,0.000,0.000,0.000,0.000
+CA1 OE-like,-0.060,-0.034,0.012,0.022
+CA2 KD-like,-0.014,-0.009,-0.010,-0.005
+CA2 OE-like,0.228,0.156,0.157,0.089
+CA1+CA2 KD-like,-0.009,-0.007,-0.011,-0.008
+CA1+CA2 OE-like,0.173,0.125,0.168,0.108

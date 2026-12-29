@@ -1,0 +1,7 @@
+Condition,Gene,Mean_predicted_change_z
+CA1 KD-like,THY1,-0.013
+CA1 OE-like,THY1,0.911
+CA2 KD-like,ETHE1,-0.037
+CA2 OE-like,ETHE1,0.382
+CA1+CA2 KD-like,ETHE1,-0.038
+CA1+CA2 OE-like,THY1,0.977
