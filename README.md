@@ -1,7 +1,16 @@
 # 4-HPAA and colorectal cancer
 
-This repository contains analysis code and selected data for *Gut microbiota-associated 4-hydroxyphenylacetic acid increases CA I and CA II expression in colorectal cancer cells*.
+This repository provides the analysis code and selected source data for the study *Gut microbiota-associated 4-hydroxyphenylacetic acid increases CA I and CA II expression in colorectal cancer cells*.
 
-[Figure 1](Figure1/) covers the gut microbiome, [Figure 2](Figure2/) tissue metabolomics, [Figure 3](Figure3/) target prediction and [Figure 4](Figure4/) bulk and single-cell transcriptomics. [Figure 5](Figure5/) contains the virtual perturbation summaries from the study report (Table S10) only.
+## Repository structure
 
-Run the `Draw_*.R` scripts with Rscript using the included tables. Upstream analyses require external datasets and additional R or Python packages listed in the scripts.
+- [Figure1](Figure1/) – Gut microbiome profiling and microbe–metabolite associations
+- [Figure2](Figure2/) – Colorectal tissue metabolomics
+- [Figure3](Figure3/) – Molecular target prediction and biochemical evidence
+- [Figure4](Figure4/) – Bulk and single-cell transcriptomic analyses
+- [Figure5](Figure5/) – Summary data for in silico perturbation of CA1 and CA2
+
+## Requirements
+
+The analyses were performed using R and Python. Relevant dependencies and input requirements are specified in the corresponding scripts.
+
