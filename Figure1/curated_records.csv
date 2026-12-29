@@ -1,0 +1,50 @@
+pmid,taxon,metabolite,host,association
+31235863,Ruminococcus bromii,DL-Tartaric acid,human,correlatively
+31235863,Ruminococcus bromii,4-Pyridoxic acid,human,causally
+25988339,Ruminococcus bromii,Propionate,human,causally
+25988339,Ruminococcus bromii,Glycerin,human,causally
+23349065,Anaerostipes hadrus,4-Hydroxyphenylacetic acid,mouse,causally
+23349065,Anaerostipes hadrus,Indole-3-acetic acid,mouse,causally
+23349065,Anaerostipes hadrus,Phenyalanine,mouse,causally
+35953094,Anaerostipes hadrus,Acetate,human,correlatively
+35953094,Anaerostipes hadrus,Butyrate,human,causally
+31142855,Faecalibacterium prausnitzii,Bile acid,human,correlatively
+23349065,Faecalibacterium prausnitzii,4-Hydroxybenzoic acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,4-Hydroxyphenylacetic acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,2-Hydroxy-2-phenylpropanoic acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,Benzoic Acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,Indole-3-carboxylic acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,Phenylpyruvic acid,mouse,causally
+23349065,Faecalibacterium prausnitzii,Phenyalanine,mouse,causally
+12324374,Faecalibacterium prausnitzii,Butyrate,human,causally
+12508881,Faecalibacterium prausnitzii,Butyrate,human,causally
+12508881,Faecalibacterium prausnitzii,D-Lactic acid,human,causally
+31030641,Faecalibacterium prausnitzii,3-Indolepropionic acid,human,causally
+22357539,Faecalibacterium prausnitzii,Butyrate,human,causally
+25900655,Faecalibacterium prausnitzii,Palmitic Acid,human,causally
+25900655,Faecalibacterium prausnitzii,Dihydrocaffeic acid,human,causally
+25900655,Faecalibacterium prausnitzii,D-Glucuronic Acid,human,causally
+31096909,Faecalibacterium prausnitzii,"2-Amino-1-methyl-6-phenylimidazo(4,5-b)pyridine",human,causally
+23692866,Faecalibacterium prausnitzii,Butyrate,mouse,causally
+29796620,Faecalibacterium prausnitzii,Butyrate,mouse,causally
+30809639,Faecalibacterium prausnitzii,Butyrate,mouse,causally
+31503404,Faecalibacterium prausnitzii,Methylazoxymethanol,mouse,causally
+35752737,Faecalibacterium prausnitzii,Butyrate,mouse,causally
+35752737,Faecalibacterium prausnitzii,Propionate,mouse,causally
+36958817,Faecalibacterium prausnitzii,Hypoxanthine,human,correlatively
+36958817,Faecalibacterium prausnitzii,Tryptamine,human,correlatively
+36958817,Faecalibacterium prausnitzii,Histidine,human,correlatively
+35953094,Faecalibacterium prausnitzii,Acetate,human,correlatively
+35953094,Faecalibacterium prausnitzii,Butyrate,human,causally
+36155191,Faecalibacterium prausnitzii,Acetate,human,correlatively
+36155191,Faecalibacterium prausnitzii,Butyrate,human,correlatively
+35953094,Agathobacter rectalis,Acetate,human,correlational
+22018234,Agathobacter rectalis,Butyrate,human,causally
+23349065,Agathobacter rectalis,2-Hydroxy-2-phenylpropanoic acid,mouse,causally
+23349065,Agathobacter rectalis,4-Hydroxybenzoic acid,mouse,causally
+23349065,Agathobacter rectalis,4-Hydroxyphenylacetic acid,mouse,causally
+23349065,Agathobacter rectalis,Benzoic Acid,mouse,causally
+23349065,Agathobacter rectalis,Indole-3-acetic acid,mouse,causally
+23349065,Agathobacter rectalis,Indole-3-carboxylic acid,mouse,causally
+23349065,Agathobacter rectalis,Phenyalanine,mouse,causally
+23349065,Agathobacter rectalis,Phenylpyruvic acid,mouse,causally
