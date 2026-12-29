@@ -1,0 +1,96 @@
+UniProt,gene_label,Target,ChEMBL ID,Target Class,probability,known_actives_3D,known_actives_2D
+Q9UQM7,CAMK2A,Calcium/calmodulin-dependent protein kinase type II subunit alpha,CHEMBL4147,Kinase,1,10,7
+P00918,CA2,Carbonic anhydrase 2,CHEMBL205,Lyase,0.829473080022709,212,95
+P15121,AKR1B1,Aldo-keto reductase family 1 member B1,CHEMBL1900,Oxidoreductase,0.808530631361443,67,23
+Q92731,ESR2,Estrogen receptor beta,CHEMBL242,Nuclear receptor,0.59607989334722,596,193
+P35354,PTGS2,Prostaglandin G/H synthase 2,CHEMBL230,Oxidoreductase,0.576209906106458,96,94
+P23219,PTGS1,Prostaglandin G/H synthase 1,CHEMBL221,Oxidoreductase,0.576209906106458,48,66
+P52895,AKR1C2,Aldo-keto reductase family 1 member C2,CHEMBL5847,Oxidoreductase,0.537477314160244,15,74
+P42330,AKR1C3,Aldo-keto reductase family 1 member C3,CHEMBL4681,Oxidoreductase,0.511780722092502,18,91
+P14679,TYR,Tyrosinase,CHEMBL1973,Oxidoreductase,0.450244497522825,91,17
+O15054,KDM6B,Lysine-specific demethylase 6B,CHEMBL1938211,Eraser,0.427273261941476,5,1
+P03372,ESR1,Estrogen receptor,CHEMBL206,Nuclear receptor,0.366284075821502,595,200
+P22748,CA4,Carbonic anhydrase 4,CHEMBL3729,Lyase,0.344934306086039,46,13
+P18031,PTPN1,Tyrosine-protein phosphatase non-receptor type 1,CHEMBL335,Phosphatase,0.339822912354826,179,27
+P35218,CA5A,"Carbonic anhydrase 5A, mitochondrial",CHEMBL4789,Lyase,0.327736327333243,22,17
+P61981,YWHAG,14-3-3 protein gamma,CHEMBL1293296,Unclassified protein,0.322211665640809,2,2
+P00915,CA1,Carbonic anhydrase 1,CHEMBL261,Lyase,0.317244423354575,155,85
+P63000,RAC1,Ras-related C3 botulinum toxin substrate 1,CHEMBL6094,Hydrolase,0.291064928062532,2,1
+P14174,MIF,Macrophage migration inhibitory factor,CHEMBL2085,Enzyme,0.285060546585268,30,9
+P60953,CDC42,Cell division control protein 42 homolog,CHEMBL6088,Hydrolase,0.283030571799942,1,1
+Q9Y2D0,CA5B,"Carbonic anhydrase 5B, mitochondrial",CHEMBL3969,Lyase,0.268542762346309,15,13
+Q9ULX7,CA14,Carbonic anhydrase 14,CHEMBL3510,Lyase,0.268542762346309,51,39
+Q16790,CA9,Carbonic anhydrase 9,CHEMBL3594,Lyase,0.268542762346309,171,65
+P43166,CA7,Carbonic anhydrase 7,CHEMBL2326,Lyase,0.268542762346309,57,50
+P23280,CA6,Carbonic anhydrase 6,CHEMBL3025,Lyase,0.268542762346309,28,18
+P07451,CA3,Carbonic anhydrase 3,CHEMBL2885,Lyase,0.268542762346309,14,7
+O43570,CA12,Carbonic anhydrase 12,CHEMBL3242,Lyase,0.268542762346309,162,55
+B2RXH2,KDM4E,Lysine-specific demethylase 4E,CHEMBL1293226,Eraser,0.265408504936876,6,3
+P09917,ALOX5,Polyunsaturated fatty acid 5-lipoxygenase,CHEMBL215,Oxidoreductase,0.258882885432158,193,100
+O75762,TRPA1,Transient receptor potential cation channel subfamily A member 1,CHEMBL6007,Voltage-gated ion channel,0.242865693312994,9,14
+P56817,BACE1,Beta-secretase 1,CHEMBL4822,Protease,0.240122230526014,70,2
+P10275,AR,Androgen receptor,CHEMBL1871,Nuclear receptor,0.233955749556222,130,20
+P37840,SNCA,Alpha-synuclein,CHEMBL6152,Unclassified protein,0.225485900253463,51,8
+P21397,MAOA,Amine oxidase [flavin-containing] A,CHEMBL1951,Oxidoreductase,0.219457665504007,118,30
+P23975,SLC6A2,Sodium-dependent noradrenaline transporter,CHEMBL222,Electrochemical transporter,0.214236526583803,8,65
+P41595,HTR2B,5-hydroxytryptamine receptor 2B,CHEMBL1833,Family A G protein-coupled receptor,0.207701567315486,36,14
+P28335,HTR2C,5-hydroxytryptamine receptor 2C,CHEMBL225,Family A G protein-coupled receptor,0.207701567315486,24,24
+P27338,MAOB,Amine oxidase [flavin-containing] B,CHEMBL2039,Oxidoreductase,0.207339213263276,148,118
+O00748,CES2,Cocaine esterase,CHEMBL3180,Hydrolase,0.196013500857266,10,53
+P15144,ANPEP,Aminopeptidase N,CHEMBL1907,Protease,0.194162493054036,23,1
+Q02928,CYP4A11,Cytochrome P450 4A11,CHEMBL3978,Cytochrome P450,0.19163974294591,5,12
+P08246,ELANE,Neutrophil elastase,CHEMBL248,Protease,0.188602893255783,21,35
+P05067,APP,Amyloid-beta precursor protein,CHEMBL2487,Membrane receptor,0.184507340390887,98,8
+P07195,LDHB,L-lactate dehydrogenase B chain,CHEMBL4940,Oxidoreductase,0.178087374790647,16,12
+P00338,LDHA,L-lactate dehydrogenase A chain,CHEMBL4835,Oxidoreductase,0.178087374790647,20,15
+Q9Y2K7,KDM2A,Lysine-specific demethylase 2A,CHEMBL1938210,Reader,0.174571217823548,3,2
+Q8NFU7,TET1,Methylcytosine dioxygenase TET1,CHEMBL4523402,Oxidoreductase,0.174571217823548,2,2
+O43151,TET3,Methylcytosine dioxygenase TET3,CHEMBL4879414,Oxidoreductase,0.174571217823548,2,3
+P53985,SLC16A1,Monocarboxylate transporter 1,CHEMBL4360,Electrochemical transporter,0.172856993472164,3,2
+P22303,ACHE,Acetylcholinesterase,CHEMBL220,Hydrolase,0.170453456709932,62,38
+P00533,EGFR,Epidermal growth factor receptor,CHEMBL203,Kinase,0.161849109883899,163,11
+Q9NZQ7,CD274,Programmed cell death 1 ligand 1,CHEMBL3580522,Unclassified protein,0.155566926898244,1,2
+Q01959,SLC6A3,Sodium-dependent dopamine transporter,CHEMBL238,Electrochemical transporter,0.155112722874556,8,76
+P21452,TACR2,Substance-K receptor,CHEMBL2327,Family A G protein-coupled receptor,0.155112722874556,3,3
+P18825,ADRA2C,Alpha-2C adrenergic receptor,CHEMBL1916,Family A G protein-coupled receptor,0.155112722874556,9,6
+P18089,ADRA2B,Alpha-2B adrenergic receptor,CHEMBL1942,Family A G protein-coupled receptor,0.155112722874556,4,5
+P0DMS8,ADORA3,Adenosine receptor A3,CHEMBL256,Family A G protein-coupled receptor,0.155112722874556,17,5
+P08913,ADRA2A,Alpha-2A adrenergic receptor,CHEMBL1867,Family A G protein-coupled receptor,0.155112722874556,9,12
+P14902,IDO1,"Indoleamine 2,3-dioxygenase 1",CHEMBL4685,Oxidoreductase,0.153614042742182,122,13
+P18054,ALOX12,Polyunsaturated fatty acid lipoxygenase ALOX12,CHEMBL3687,Enzyme,0.150724696930012,38,13
+P17706,PTPN2,Tyrosine-protein phosphatase non-receptor type 2,CHEMBL3807,Phosphatase,0.150084618951298,19,2
+P04278,SHBG,Sex hormone-binding globulin,CHEMBL3305,Secreted protein,0.148944522920793,7,17
+P10997,IAPP,Islet amyloid polypeptide,CHEMBL1914266,Secreted protein,0.146816819274011,16,9
+Q04828,AKR1C1,Aldo-keto reductase family 1 member C1,CHEMBL5905,Oxidoreductase,0.145950973292005,19,11
+P35462,DRD3,D(3) dopamine receptor,CHEMBL234,Family A G protein-coupled receptor,0.145678523236397,39,25
+P16083,NQO2,Ribosyldihydronicotinamide dehydrogenase [quinone],CHEMBL3959,Oxidoreductase,0.143680234492276,16,13
+P34972,CNR2,Cannabinoid receptor 2,CHEMBL253,Family A G protein-coupled receptor,0.143175775053601,45,75
+P06239,LCK,Tyrosine-protein kinase Lck,CHEMBL258,Kinase,0.142257044788174,35,6
+P08575,PTPRC,Receptor-type tyrosine-protein phosphatase C,CHEMBL3243,Phosphatase,0.141529546958449,10,4
+P02768,ALB,Albumin,CHEMBL3253,Secreted protein,0.139920949546269,17,6
+P31645,SLC6A4,Sodium-dependent serotonin transporter,CHEMBL228,Electrochemical transporter,0.139705179124362,4,86
+P02766,TTR,Transthyretin,CHEMBL3194,Secreted protein,0.137564438105084,52,14
+P10145,CXCL8,Interleukin-8,CHEMBL2157,Secreted protein,0.135107381221652,0,10
+P10828,THRB,Thyroid hormone receptor beta,CHEMBL1947,Nuclear receptor,0.134458628071958,73,87
+P10827,THRA,Thyroid hormone receptor alpha,CHEMBL1860,Nuclear receptor,0.134458628071958,71,77
+P62508,ESRRG,Estrogen-related receptor gamma,CHEMBL4245,Nuclear receptor,0.128708001791586,4,5
+P50406,HTR6,5-hydroxytryptamine receptor 6,CHEMBL3371,Family A G protein-coupled receptor,0.128708001791586,5,4
+P19793,RXRA,Retinoic acid receptor RXR-alpha,CHEMBL2061,Nuclear receptor,0.128035455183533,4,38
+P06241,FYN,Tyrosine-protein kinase Fyn,CHEMBL1841,Kinase,0.127933112520615,20,8
+P05177,CYP1A2,Cytochrome P450 1A2,CHEMBL3356,Cytochrome P450,0.126600796053906,6,2
+P14061,HSD17B1,17-beta-hydroxysteroid dehydrogenase type 1,CHEMBL3181,Oxidoreductase,0.125957017347066,154,55
+P08069,IGF1R,Insulin-like growth factor 1 receptor,CHEMBL1957,Kinase,0.123114105829205,31,14
+Q9NZ45,CISD1,CDGSH iron-sulfur domain-containing protein 1,CHEMBL1795168,Unclassified protein,0.122587519853355,18,3
+P16050,ALOX15,Polyunsaturated fatty acid lipoxygenase ALOX15,CHEMBL2903,Oxidoreductase,0.121010502583168,73,24
+P14618,PKM,Pyruvate kinase PKM,CHEMBL1075189,Enzyme,0.119903222955353,16,1
+P12931,SRC,Proto-oncogene tyrosine-protein kinase Src,CHEMBL267,Kinase,0.119151675235609,85,6
+Q9C0B1,FTO,Alpha-ketoglutarate-dependent dioxygenase FTO,CHEMBL2331065,Oxidoreductase,0.119094451595236,49,1
+Q15722,LTB4R,Leukotriene B4 receptor 1,CHEMBL3911,Family A G protein-coupled receptor,0.118937967540171,3,8
+P37059,HSD17B2,17-beta-hydroxysteroid dehydrogenase type 2,CHEMBL2789,Oxidoreductase,0.118937967540171,150,24
+P11511,CYP19A1,Aromatase,CHEMBL1978,Cytochrome P450,0.118937967540171,113,57
+O75460,ERN1,Serine/threonine-protein kinase/endoribonuclease IRE1,CHEMBL1163101,Enzyme,0.118052106809812,164,27
+Q96S37,SLC22A12,Solute carrier family 22 member 12,CHEMBL6120,Electrochemical transporter,0.117991535456178,72,6
+P06276,BCHE,Cholinesterase,CHEMBL1914,Hydrolase,0.117446212775434,29,13
+P27695,APEX1,DNA repair nuclease/redox regulator APEX1,CHEMBL5619,Enzyme,0.117114587163898,11,1
+P14920,DAO,D-amino-acid oxidase,CHEMBL5485,Oxidoreductase,0.116057976795888,122,1
+P24557,TBXAS1,Thromboxane-A synthase,CHEMBL1835,Cytochrome P450,0.115314280711189,8,7
